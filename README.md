@@ -1,6 +1,6 @@
 > Учебная копия: проект повторён по готовому примеру курса. Исходный проект: [vimmortis-crypto/pulse-day](https://github.com/vimmortis-crypto/pulse-day). Авторство исходного приложения не приписывается владельцу этой копии.
 >
-> [Открыть приложение](https://andrey-ceber.github.io/pulse-day/) · [Скачать версию 1.3.0 из исходного проекта](https://github.com/vimmortis-crypto/pulse-day/releases/tag/v1.3.0)
+> [Открыть приложение](https://andrey-ceber.github.io/pulse-day/) · [Скачать версию 1.3.0](https://github.com/Andrey-ceber/pulse-day/releases/tag/v1.3.0)
 
 # Пульс дня
 
@@ -8,7 +8,7 @@
 
 ## Как открыть
 
-[Открыть приложение](https://vimmortis-crypto.github.io/pulse-day/) · [Скачать версию 1.3.0](https://github.com/vimmortis-crypto/pulse-day/releases/download/v1.3.0/pulse-day-v1.3.0.zip)
+[Открыть приложение](https://andrey-ceber.github.io/pulse-day/) · [Скачать версию 1.3.0](https://github.com/Andrey-ceber/pulse-day/releases/tag/v1.3.0)
 
 1. Скачайте и распакуйте архив версии.
 2. В распакованной папке откройте `index.html` в современном браузере. Для первого запуска подойдёт Chrome.
